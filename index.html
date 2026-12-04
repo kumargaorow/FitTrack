@@ -1,1 +1,23 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f5f7fb"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><link rel="stylesheet" href="style.css"><title>FitTrack</title></head><body><header><div><small>YOUR TRAINING COMPANION</small><h1>FitTrack<span>●</span></h1></div><button id="backup">Backup</button></header><main id="app"></main><nav id="nav"></nav><script src="app.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="application-version" content="2.0.0">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5f7fb">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="FitTrack">
+<meta name="color-scheme" content="light">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+<title>FitTrack - Your training companion</title>
+</head>
+<body>
+<a class="skip-link" href="#app">Skip to content</a>
+<header class="app-header"><div class="brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 8v8m4-11v14M7 12h10m0-7v14m4-11v8"/></svg></span><div><h1>FitTrack<span aria-hidden="true">.</span></h1><small>YOUR TRAINING COMPANION</small></div></div><button id="backup" class="header-backup" aria-label="Backup and restore data">Backup</button></header>
+<section id="notice" role="status" aria-live="polite" aria-atomic="true" hidden><p id="noticeText"></p><div class="row"><button id="retrySave" class="primary" hidden>Retry save</button><button id="dismissNotice">Dismiss</button></div></section>
+<main id="app" tabindex="-1" aria-label="FitTrack content"></main>
+<nav id="nav" aria-label="Main navigation"></nav>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>
