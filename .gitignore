@@ -1,0 +1,18 @@
+# Private fitness exports and recovery files must never be published.
+FitTrack-*.json
+**/*backup*.json
+**/*recovery*.json
+backups/
+exports/
+private/
+progress-photos/
+# Local configuration and evaluation output (approved assets remain tracked).
+.env
+.env.*
+!.env.example
+node_modules/
+.release-audit/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

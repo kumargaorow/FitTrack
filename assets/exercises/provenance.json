@@ -1,0 +1,36 @@
+[
+  {
+    "exercise": "Flat bench press",
+    "path": "assets/exercises/bench-press.mp4",
+    "source": "https://wger.de/media/exercise-video/73/636fc5a2-b156-4de7-9c1a-6f9ff8a74ccb.MP4",
+    "metadata": "https://wger.de/api/v2/video/83/",
+    "creator": "Goulart",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "bytes": 602310,
+    "sha256": "435b5e31a4d338ab7928d7481d78702a1d0acfadc6130e25e5ecca4c0257f49a",
+    "duration": "8.94",
+    "width": 640,
+    "height": 352,
+    "changes": "None; byte-for-byte original",
+    "verification": "Chromium decoded; movement/equipment reviewed at sampled frames; trainer review pending",
+    "date": "2026-12-04"
+  },
+  {
+    "exercise": "Dumbbell shoulder press",
+    "path": "assets/exercises/dumbbell-shoulder-press.mp4",
+    "source": "https://wger.de/media/exercise-video/567/f8d771f9-492f-4743-a45d-747a3ef735ae.mp4",
+    "metadata": "https://wger.de/api/v2/video/114/",
+    "creator": "Goulart",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "bytes": 4050484,
+    "sha256": "7d2b32e5e503464a39334ba4ab3a46cad2dc534499fdfecde36960ed65c5ca20",
+    "duration": "6.47",
+    "width": 1920,
+    "height": 1080,
+    "changes": "None; byte-for-byte original",
+    "verification": "Chromium decoded; movement/equipment reviewed at sampled frames; trainer review pending",
+    "date": "2026-12-04"
+  }
+]
